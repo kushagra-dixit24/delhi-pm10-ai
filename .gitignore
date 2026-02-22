@@ -1,0 +1,4 @@
+climate1/
+__pycache__/
+*.pyc
+.env
